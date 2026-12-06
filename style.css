@@ -442,3 +442,15 @@ body {
     object-fit: cover;
     object-position: center;
 }
+.hero-image {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 50px;
+}
+.hero-image img{
+    display: block;
+}
+.hero {
+    overflow: visible;
+    padding-bottom: 70px;
+}
