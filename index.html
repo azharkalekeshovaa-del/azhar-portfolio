@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Personal portfolio of Azhar Kalekeshova, Information Systems student at KBTU.">
+
+    <meta name="author" content="Azhar Kalekeshova">
+
+    <title>Azhar Kalekeshova | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">AK<span>.</span></a>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" data-i18n="navHome">Home</a>
+                <a href="#about" data-i18n="navAbout">About</a>
+                <a href="#education" data-i18n="navEducation">Education</a>
+                <a href="#subjects" data-i18n="navSubjects">Subjects</a>
+                <a href="#skills" data-i18n="navSkills">Skills</a>
+                <a href="#projects" data-i18n="navProjects">Projects</a>
+                <a href="#contact" data-i18n="navContact">Contact</a>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <select id="languageSelect" aria-label="Select language">
+                    <option value="en">EN</option>
+                    <option value="ru">RU</option>
+                    <option value="kk">ҚАЗ</option>
+                </select>
+
+                <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                    <i data-lucide="menu"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HOME -->
+
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow" data-i18n="welcome">
+                    WELCOME TO MY PORTFOLIO
+                </p>
+
+                <h1>
+                    <span data-i18n="hello">Hello, I'm</span>
+                    <span class="accent">Azhar Kalekeshova</span>
+                </h1>
+
+                <h2 data-i18n="role">
+                    Information Systems Student
+                </h2>
+
+                <p class="hero-description" data-i18n="heroText">
+                    I am an Information Systems student at KBTU.
+                    I am interested in technology, business and digital innovation.
+                    I enjoy learning how useful digital solutions are created.
+                </p>
+
+                <a href="#about" class="primary-btn" data-i18n="explore">
+                    Explore my portfolio
+                    <i data-lucide="arrow-down"></i>
+                </a>
+
+            </div>
+
+
+            <div class="hero-decoration">
+                <div class="hero-image">
+                    <img src="azhar.jpg" alt="Azhar Kalekeshova">
+                </div>
+
+                <div class="hero-card">
+
+                    <div class="hero-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+
+                    <h3>KBTU</h3>
+
+                    <p data-i18n="heroUniversity">
+                        Information Systems
+                    </p>
+
+                    <span class="hero-dot"></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT ME -->
+
+        <section class="section container" id="about">
+
+            <p class="eyebrow" data-i18n="aboutEyebrow">
+                GET TO KNOW ME
+            </p>
+
+            <h2 class="section-title" data-i18n="aboutTitle">
+                About Me
+            </h2>
+
+            <p class="section-text" data-i18n="aboutIntro">
+                My name is Azhar Kalekeshova.
+                I am an Information Systems student at
+                Kazakhstan-British Technical University.
+                I am interested in the intersection of technology,
+                business and digital innovation.
+            </p>
+
+            <p class="section-text" data-i18n="aboutText">
+                I chose Information Systems because it combines
+                two things I enjoy: understanding how technology works
+                and discovering how it can help businesses and people.
+                At university, I am learning programming, databases
+                and systems analysis.
+                I enjoy working in teams and exploring new ideas.
+                I believe digital innovation begins with listening,
+                asking the right questions and understanding problems.
+            </p>
+
+
+            <div class="card-grid">
+
+                <div class="info-card">
+
+                    <i data-lucide="graduation-cap"></i>
+
+                    <div>
+                        <h3 data-i18n="aboutUniversity">University</h3>
+                        <p>KBTU</p>
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <i data-lucide="book-open"></i>
+
+                    <div>
+                        <h3 data-i18n="aboutMajor">Major</h3>
+                        <p data-i18n="aboutMajorValue">Information Systems</p>
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <i data-lucide="map-pin"></i>
+
+                    <div>
+                        <h3 data-i18n="aboutCity">Location</h3>
+                        <p data-i18n="aboutCityValue">Almaty, Kazakhstan</p>
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <i data-lucide="languages"></i>
+
+                    <div>
+                        <h3 data-i18n="aboutLanguages">Languages</h3>
+                        <p data-i18n="aboutLanguagesValue">
+                            Kazakh, Russian, English
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section class="section section-soft" id="education">
+
+            <div class="container">
+
+                <p class="eyebrow" data-i18n="educationEyebrow">
+                    MY ACADEMIC BACKGROUND
+                </p>
+
+                <h2 class="section-title" data-i18n="educationTitle">
+                    Education
+                </h2>
+
+                <div class="info-card">
+
+                    <i data-lucide="graduation-cap"></i>
+
+                    <div>
+
+                        <h3>Kazakhstan-British Technical University</h3>
+
+                        <p data-i18n="educationDegree">
+                            Bachelor's Degree in Information Systems
+                        </p>
+
+                        <p data-i18n="educationPeriod">
+                            2025 – 2029
+                        </p>
+
+                        <p data-i18n="educationDescription">
+                            Studying at the School of Information Technology
+                            and Engineering. The program combines software
+                            development, data management and business analysis.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card-grid">
+
+                    <div class="achievement-card">
+                        <i data-lucide="calendar"></i>
+                        <h3 data-i18n="educationDuration">4 Years</h3>
+                        <p data-i18n="educationDurationText">Study duration</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <i data-lucide="globe"></i>
+                        <h3>EN</h3>
+                        <p data-i18n="educationLanguage">Language of instruction</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <i data-lucide="monitor"></i>
+                        <h3>IT</h3>
+                        <p data-i18n="educationSchool">School of Engineering</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUBJECTS -->
+
+        <section class="section container" id="subjects">
+
+            <p class="eyebrow" data-i18n="subjectsEyebrow">
+                MY ACADEMIC JOURNEY
+            </p>
+
+            <h2 class="section-title" data-i18n="subjectsTitle">
+                Main Subjects
+            </h2>
+
+            <p class="section-text" data-i18n="subjectsText">
+                My university studies help me develop technical,
+                analytical and business-related knowledge.
+            </p>
+
+
+            <div class="card-grid">
+
+                <div class="hobby-card">
+                    <i data-lucide="code"></i>
+                    <h3 data-i18n="subject1">Programming Fundamentals</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <i data-lucide="database"></i>
+                    <h3 data-i18n="subject2">Databases</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <i data-lucide="globe"></i>
+                    <h3 data-i18n="subject3">Web Development</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <i data-lucide="calculator"></i>
+                    <h3 data-i18n="subject4">Discrete Mathematics</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <i data-lucide="network"></i>
+                    <h3 data-i18n="subject5">Systems Analysis and Design</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <i data-lucide="briefcase-business"></i>
+                    <h3 data-i18n="subject6">Business Fundamentals</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+
+        <section class="section section-soft" id="skills">
+
+            <div class="container">
+
+                <p class="eyebrow" data-i18n="skillsEyebrow">
+                    WHAT I CAN DO
+                </p>
+
+                <h2 class="section-title" data-i18n="skillsTitle">
+                    My Skills
+                </h2>
+
+                <p class="section-text" data-i18n="skillsText">
+                    Technical and personal skills that I continue
+                    to develop through university studies and practice.
+                </p>
+
+
+                <div class="card-grid">
+
+                    <div class="achievement-card">
+
+                        <div class="card-icon">
+                            <i data-lucide="code"></i>
+                        </div>
+
+                        <h3 data-i18n="skill1Title">Programming</h3>
+
+                        <p data-i18n="skill1Text">
+                            Learning to write clear code and understand
+                            programming concepts.
+                        </p>
+
+                        <p>Python · SQL · HTML · CSS · JavaScript</p>
+
+                    </div>
+
+
+                    <div class="achievement-card">
+
+                        <div class="card-icon">
+                            <i data-lucide="users"></i>
+                        </div>
+
+                        <h3 data-i18n="skill2Title">Teamwork</h3>
+
+                        <p data-i18n="skill2Text">
+                            Collaborating with others, planning tasks
+                            and contributing to group projects.
+                        </p>
+
+                        <p data-i18n="skill2Tags">
+                            Group Projects · Planning · Responsibility
+                        </p>
+
+                    </div>
+
+
+                    <div class="achievement-card">
+
+                        <div class="card-icon">
+                            <i data-lucide="messages-square"></i>
+                        </div>
+
+                        <h3 data-i18n="skill3Title">Communication</h3>
+
+                        <p data-i18n="skill3Text">
+                            Presenting ideas, preparing presentations
+                            and communicating in different languages.
+                        </p>
+
+                        <p data-i18n="skill3Tags">
+                            Presentations · Writing · Languages
+                        </p>
+
+                    </div>
+
+
+                    <div class="achievement-card">
+
+                        <div class="card-icon">
+                            <i data-lucide="lightbulb"></i>
+                        </div>
+
+                        <h3 data-i18n="skill4Title">Problem Solving</h3>
+
+                        <p data-i18n="skill4Text">
+                            Breaking complex tasks into smaller steps
+                            and searching for effective solutions.
+                        </p>
+
+                        <p data-i18n="skill4Tags">
+                            Analysis · Logic · Attention to Detail
+                        </p>
+
+                    </div>
+
+
+                    <div class="achievement-card">
+
+                        <div class="card-icon">
+                            <i data-lucide="monitor-smartphone"></i>
+                        </div>
+
+                        <h3 data-i18n="skill5Title">Digital Tools</h3>
+
+                        <p data-i18n="skill5Text">
+                            Exploring digital tools for design,
+                            data management and collaboration.
+                        </p>
+
+                        <p>Figma · Excel · Git · Notion</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+
+        <section class="section container" id="projects">
+
+            <p class="eyebrow" data-i18n="projectsEyebrow">
+                MY UNIVERSITY WORK
+            </p>
+
+            <h2 class="section-title" data-i18n="projectsTitle">
+                Projects
+            </h2>
+
+            <p class="section-text" data-i18n="projectsText">
+                Practical projects completed during my university studies.
+                These projects help me develop programming,
+                problem-solving and application development skills.
+            </p>
+
+
+            <div class="card-grid">
+
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="building-2"></i>
+                    </div>
+
+                    <h3>Smart Campus</h3>
+
+                    <p data-i18n="project1Text">
+                        A prototype of an AI-enabled classroom availability
+                        explanation system. It helps students understand
+                        why a classroom is unavailable without changing
+                        the original availability decision.
+                    </p>
+
+                    <p>AI · Smart Campus · Prototype</p>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="calculator"></i>
+                    </div>
+
+                    <h3>PyCalculator</h3>
+
+                    <p data-i18n="project2Text">
+                        A calculator developed using Python.
+                        The project includes source code,
+                        documentation and automated tests.
+                        Five tests passed successfully.
+                    </p>
+
+                    <p>Python · Pytest</p>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="list-checks"></i>
+                    </div>
+
+                    <h3>Task Tracker</h3>
+
+                    <p data-i18n="project3Text">
+                        A task management application created with Kodular.
+                        It allows users to add tasks, mark them as completed
+                        and delete tasks.
+                    </p>
+
+                    <p>Kodular · App Development</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOBBIES -->
+
+        <section class="section section-soft" id="hobbies">
+
+            <div class="container">
+
+                <p class="eyebrow" data-i18n="hobbiesEyebrow">
+                    MY FREE TIME
+                </p>
+
+                <h2 class="section-title" data-i18n="hobbiesTitle">
+                    Hobbies and Interests
+                </h2>
+
+                <p class="section-text" data-i18n="hobbiesText">
+                    Outside university, I enjoy activities
+                    that help me stay active, creative and inspired.
+                </p>
+
+
+                <div class="card-grid">
+
+                    <div class="hobby-card">
+                        <i data-lucide="volleyball"></i>
+                        <h3 data-i18n="hobby1">Volleyball</h3>
+                        <p data-i18n="hobby1Text">
+                            I enjoy playing volleyball and being part
+                            of a team.
+                        </p>
+                    </div>
+
+
+                    <div class="hobby-card">
+                        <i data-lucide="film"></i>
+                        <h3 data-i18n="hobby2">Watching Movies</h3>
+                        <p data-i18n="hobby2Text">
+                            Watching movies is one of my favorite
+                            ways to spend free time.
+                        </p>
+                    </div>
+
+
+                    <div class="hobby-card">
+                        <i data-lucide="dumbbell"></i>
+                        <h3 data-i18n="hobby3">Training</h3>
+                        <p data-i18n="hobby3Text">
+                            I enjoy workouts and staying physically active.
+                        </p>
+                    </div>
+
+
+                    <div class="hobby-card">
+                        <i data-lucide="music-2"></i>
+                        <h3 data-i18n="hobby4">Dancing</h3>
+                        <p data-i18n="hobby4Text">
+                            Dancing allows me to express myself
+                            and develop creativity.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACHIEVEMENTS -->
+
+        <section class="section container" id="achievements">
+
+            <p class="eyebrow" data-i18n="achievementsEyebrow">
+                MY MILESTONES
+            </p>
+
+            <h2 class="section-title" data-i18n="achievementsTitle">
+                Achievements
+            </h2>
+
+            <p class="section-text" data-i18n="achievementsText">
+                Some of my achievements and experiences
+                from my school years.
+            </p>
+
+
+            <div class="card-grid">
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="trophy"></i>
+                    </div>
+
+                    <h3 data-i18n="achievement1Title">
+                        Dance Competitions
+                    </h3>
+
+                    <p data-i18n="achievement1Text">
+                        Received prize-winning places in dance
+                        competitions during my school years.
+                    </p>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+
+                    <h3 data-i18n="achievement2Title">
+                        Academic Competitions
+                    </h3>
+
+                    <p data-i18n="achievement2Text">
+                        Participated in school subject competitions,
+                        gaining valuable learning experience.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXTRACURRICULAR ACTIVITIES -->
+
+        <section class="section section-soft" id="activities">
+
+            <div class="container">
+
+                <p class="eyebrow" data-i18n="activitiesEyebrow">
+                    BEYOND THE CLASSROOM
+                </p>
+
+                <h2 class="section-title" data-i18n="activitiesTitle">
+                    Extracurricular Activities
+                </h2>
+
+                <p class="section-text" data-i18n="activitiesText">
+                    I enjoy participating in activities outside
+                    my academic studies. Sports, dance and creative
+                    interests help me develop discipline,
+                    teamwork and confidence.
+                </p>
+
+                <div class="info-card">
+
+                    <i data-lucide="users"></i>
+
+                    <div>
+
+                        <h3 data-i18n="activitiesSubtitle">
+                            Personal Development
+                        </h3>
+
+                        <p data-i18n="activitiesDescription">
+                            Through sports and creative activities,
+                            I continue to improve my communication,
+                            cooperation and personal skills.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FUTURE PLANS -->
+
+        <section class="section container" id="future">
+
+            <p class="eyebrow" data-i18n="futureEyebrow">
+                LOOKING AHEAD
+            </p>
+
+            <h2 class="section-title" data-i18n="futureTitle">
+                Future Plans
+            </h2>
+
+            <p class="section-text" data-i18n="futureText">
+                My academic and professional goals
+                for the coming years.
+            </p>
+
+
+            <div class="card-grid">
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+
+                    <span data-i18n="futureNow">NOW</span>
+
+                    <h3 data-i18n="future1Title">
+                        Building a Strong Foundation
+                    </h3>
+
+                    <p data-i18n="future1Text">
+                        Continue my university studies,
+                        improve programming and data skills,
+                        and participate in student activities.
+                    </p>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="briefcase-business"></i>
+                    </div>
+
+                    <span data-i18n="futureTwoYears">NEXT 2 YEARS</span>
+
+                    <h3 data-i18n="future2Title">
+                        Gaining Practical Experience
+                    </h3>
+
+                    <p data-i18n="future2Text">
+                        Gain practical experience through internships
+                        in IT or fintech companies and participate
+                        in projects related to real business problems.
+                    </p>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="rocket"></i>
+                    </div>
+
+                    <span data-i18n="futureAfter">AFTER GRADUATION</span>
+
+                    <h3 data-i18n="future3Title">
+                        Growing as an IT Professional
+                    </h3>
+
+                    <p data-i18n="future3Text">
+                        Develop a career in business or systems analysis,
+                        consider postgraduate studies and contribute
+                        to digital projects in Kazakhstan.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="section section-soft" id="contact">
+
+            <div class="container">
+
+                <p class="eyebrow" data-i18n="contactEyebrow">
+                    GET IN TOUCH
+                </p>
+
+                <h2 class="section-title" data-i18n="contactTitle">
+                    Contact Me
+                </h2>
+
+                <p class="section-text" data-i18n="contactText">
+                    I am open to internships, student projects
+                    and new opportunities. Feel free to contact me!
+                </p>
+
+
+                <div class="card-grid">
+
+                    <div class="info-card">
+
+                        <i data-lucide="mail"></i>
+
+                        <div>
+                            <h3 data-i18n="contactEmail">Email</h3>
+                            <a href="mailto:kalekezovaazar@gmail.com">
+                                kalekezovaazar@gmail.com
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <i data-lucide="instagram"></i>
+
+                        <div>
+                            <h3>Instagram</h3>
+                            <a href="https://instagram.com/azharkalekeshovaa"
+                                target="_blank" rel="noopener noreferrer">
+                                @azharkalekeshovaa
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <i data-lucide="send"></i>
+
+                        <div>
+                            <h3>Telegram</h3>
+                            <a href="https://t.me/kalekeshovaa"
+                                target="_blank" rel="noopener noreferrer">
+                                @kalekeshovaa
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <i data-lucide="github"></i>
+
+                        <div>
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/azharkalekeshovaa-dev"
+                                target="_blank" rel="noopener noreferrer">
+                                azharkalekeshovaa-dev
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <i data-lucide="music"></i>
+
+                        <div>
+                            <h3>TikTok</h3>
+                            <a href="https://tiktok.com/@azharkalekeshovaa"
+                                target="_blank" rel="noopener noreferrer">
+                                @azharkalekeshovaa
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRIVACY STATEMENT -->
+
+        <section class="section container" id="privacy">
+
+            <p class="eyebrow" data-i18n="privacyEyebrow">
+                YOUR PRIVACY MATTERS
+            </p>
+
+            <h2 class="section-title" data-i18n="privacyTitle">
+                Privacy Statement
+            </h2>
+
+            <p class="section-text" data-i18n="privacyText">
+                This portfolio website is created for educational
+                and professional presentation purposes.
+                It does not collect or store personal information
+                through forms or databases.
+                External social media links are subject to the
+                privacy policies of their respective platforms.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Azhar Kalekeshova.
+            <span data-i18n="footerText">All rights reserved.</span>
+        </p>
+
+        <a href="#privacy" data-i18n="privacyLink">
+            Privacy Statement
+        </a>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
