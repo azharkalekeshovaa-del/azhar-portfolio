@@ -429,28 +429,44 @@ body {
         align-items: flex-start;
     }
 }
+.hero-decoration {
+    width: 300px;
+    height: auto;
+    min-height: 0;
+    flex-shrink: 0;
+    background: none;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    animation: none;
+}
+
 .hero-image {
     width: 300px;
     height: 350px;
     overflow: hidden;
     border-radius: 20px;
+    margin-bottom: 0;
 }
 
 .hero-image img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
 }
-.hero-image {
-    position: relative;
-    z-index: 2;
-    margin-bottom: 50px;
+
+.hero-card {
+    width: 230px;
 }
-.hero-image img{
-    display: block;
-}
-.hero {
-    overflow: visible;
-    padding-bottom: 70px;
+
+@media (max-width: 650px) {
+    .hero-decoration {
+        width: 100%;
+        height: auto;
+    }
 }
