@@ -430,7 +430,7 @@ body {
     }
 }
 .hero-decoration {
-    width: 300px;
+    width: 220px;
     max-width: 100%;
     height: auto;
     min-height: 0;
@@ -447,9 +447,9 @@ body {
 
 .hero-image {
     display: block;
-    width: 300px;
+    width: 220px;
     max-width: 100%;
-    height: 350px;
+    height: 260px;
     overflow: hidden;
     border-radius: 20px;
     object-fit: cover;
@@ -466,19 +466,36 @@ body {
 
 @media (max-width: 650px) {
     .hero-decoration {
-        width: 100%;
-        max-width: 300px;
+        width: 220px;
+        max-width: 100%;
         margin: 0 auto;
         align-items: center;
     }
 
     .hero-image {
-        width: 100%;
-        max-width: 300px;
-        height: 350px;
+        width: 220px;
+        max-width: 100%;
+        height: 260px;
     }
 
     .hero {
         overflow: hidden;
     }
+}
+.hero-card {
+    width: 260px;
+    min-height: 180px;
+    padding: 35px 20px;
+    position: relative;
+    z-index: 2;
+    margin-top: -220px;
+    background: #FFF9F5;
+}
+
+.hero-card h3 {
+    font-size: 36px;
+}
+
+.hero-card p {
+    font-size: 15px;
 }
