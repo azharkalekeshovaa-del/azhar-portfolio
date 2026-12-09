@@ -429,113 +429,44 @@ body {
         align-items: flex-start;
     }
 }
-
-/* HERO SECTION */
-.hero {
-    min-height: 650px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 60px;
-    padding: 70px 0;
-    overflow: hidden;
-}
-
-.hero-content {
-    flex: 1;
-    max-width: 600px;
-    min-width: 0;
-}
-
 .hero-decoration {
-    flex: 0 0 400px;
-    width: 400px;
-    height: 460px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 300px;
+    height: auto;
+    min-height: 0;
+    flex-shrink: 0;
     background: none;
     border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
     animation: none;
 }
 
 .hero-image {
-    position: absolute;
-    top: 20px;
-    right: 0;
-    width: 290px;
-    height: 390px;
-    border-radius: 25px;
+    width: 300px;
+    height: 350px;
     overflow: hidden;
-    object-fit: cover;
-    box-shadow: 0 15px 40px rgba(112,70,83,0.15);
+    border-radius: 20px;
+    margin-bottom: 0;
 }
 
 .hero-image img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 25px;
+    object-position: center;
 }
 
 .hero-card {
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    z-index: 2;
-    width: 250px;
-    min-height: 180px;
-    margin: 0;
-    padding: 30px 20px;
-    background: var(--background);
-    border: 1px solid var(--border);
-    border-radius: 25px;
-    text-align: center;
-    box-shadow: 0 15px 40px rgba(112,70,83,0.12);
-}
-
-.hero-card h3 {
-    font-size: 36px;
-}
-
-/* RESPONSIVE */
-@media (max-width: 900px) {
-    .hero {
-        gap: 25px;
-    }
-
-    .hero-decoration {
-        flex-basis: 320px;
-        width: 320px;
-    }
+    width: 230px;
 }
 
 @media (max-width: 650px) {
-    .hero {
-        flex-direction: column;
-        align-items: center;
-        padding: 60px 0;
-    }
-
-    .hero-content {
-        width: 100%;
-    }
-
     .hero-decoration {
-        width: 290px;
-        flex: 0 0 390px;
-        height: 390px;
-        margin: 0 auto;
-    }
-
-    .hero-image {
-        width: 230px;
-        height: 310px;
-    }
-
-    .hero-card {
-        width: 210px;
-        min-height: 150px;
+        width: 100%;
+        height: auto;
     }
 }
