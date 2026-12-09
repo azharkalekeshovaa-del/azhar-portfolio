@@ -449,24 +449,11 @@ body {
     height: 350px;
     overflow: hidden;
     border-radius: 20px;
-    margin-bottom: 0;
 }
 
 .hero-image img {
-    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
-}
-
-.hero-card {
-    width: 230px;
-}
-
-@media (max-width: 650px) {
-    .hero-decoration {
-        width: 100%;
-        height: auto;
-    }
 }
